@@ -27,4 +27,15 @@
         top: 50%;
         position: absolute;
     }
+
+    figcaption {
+        position: absolute;
+        bottom: 0;
+
+        padding: 24px;
+
+        h2 {
+            margin-top: 8px;
+        }
+    }
 }
