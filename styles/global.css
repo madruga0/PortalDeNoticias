@@ -50,8 +50,14 @@ a:hover {
 h1,
 h2,
 h3 {
-    font: inherit; /*Esquece o padrao do navegador, herde as que eu lhe passar*/
+    font: inherit;
+    /*Esquece o padrao do navegador, herde as que eu lhe passar*/
     /*Herdando do pai de onde ele esta dentro*/
+}
+
+img {
+    max-width: 100%;
+    /*Respeite a largura maxima de 100%, relativo a largura da caixa que voce esta*/
 }
 
 
@@ -61,14 +67,6 @@ h3 {
     margin-inline-start: auto;
 }
 
-
-/* utility-first -> classe que faz apenas uma coisa no CSS */
-/* Classes utilitarias */
-.grid {
-    display: grid;
+main {
+    margin-top: 40px;
 }
-
-.grid-flow-col {
-    grid-auto-flow: column;
-}
-/* utility-first -> classe que faz apenas uma coisa no CSS */
