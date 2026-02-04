@@ -1,0 +1,30 @@
+#primary {
+    padding-block: 20px;
+
+    div {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+    
+    /*  NESTING CSS */
+    /* #primary div:nth-child(2) */
+
+    div:nth-child(2) {
+        margin-inline: auto; /* pegar eixo horizontal -> esquerda e direita */
+    }
+
+    div:nth-child(3) {
+        justify-self: end;
+    }
+}
+
+
+#secondary {
+    padding-block: 14px;
+    border: 1px solid var(--stroke-color);
+    border-inline: none;
+}
+
+
+

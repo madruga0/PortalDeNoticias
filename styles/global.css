@@ -53,3 +53,22 @@ h3 {
     font: inherit; /*Esquece o padrao do navegador, herde as que eu lhe passar*/
     /*Herdando do pai de onde ele esta dentro*/
 }
+
+
+.container {
+    max-width: 1280px;
+    padding-inline: 32px;
+    margin-inline-start: auto;
+}
+
+
+/* utility-first -> classe que faz apenas uma coisa no CSS */
+/* Classes utilitarias */
+.grid {
+    display: grid;
+}
+
+.grid-flow-col {
+    grid-auto-flow: column;
+}
+/* utility-first -> classe que faz apenas uma coisa no CSS */
