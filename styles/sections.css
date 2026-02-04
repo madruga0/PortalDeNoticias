@@ -3,6 +3,28 @@
         height: 100%;
         object-fit: cover;
         /*cobertura de todo o espaco que ta sobrando*/
-        border-radius: 4px;
+    }
+
+}
+
+/* Vale a pena estudar sobre esses elementos CSS -> overflow, inset(review), position(review) */
+/* linear-gradient */
+
+/*
+        background: linear-gradient(180deg,
+                transparent, #020617);
+*/
+.card {
+    position: relative;
+    border-radius: 4px;
+    overflow: hidden;
+
+    &::before {
+        content: "";
+        inset: 0;
+        background: linear-gradient(180deg,
+                transparent, #020617);
+        top: 50%;
+        position: absolute;
     }
 }
